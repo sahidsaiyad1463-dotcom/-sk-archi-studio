@@ -1,30 +1,25 @@
-# SK ARCHI STUDIO — V1.0 foundation
+# SK ARCHI STUDIO
 
-A static React + TypeScript + Vite starter for GitHub Pages.
+Design. Visualize. Experience.
 
-## Included in this foundation
-- Responsive workspace shell
-- Basic 2D drawing canvas with line, wall, rectangle and circle tools
-- Select and delete objects
-- Zoom controls, grid toggle, undo/redo
-- Save the current project in this browser's local storage
-- Export the current drawing as SVG
+## Included in this build
+- Responsive 2D drawing workspace: select, wall, line, rectangle, circle, door, window, stairs and room label tools.
+- Starter measurement display in feet/inches and meters.
+- Undo/redo, grid, zoom, object properties, duplicate and delete.
+- Local project save/open/delete using browser localStorage.
+- 1BHK and 2BHK starter templates.
+- SVG and PDF export.
+- Three.js orbitable 3D preview and a basic interior preview.
+- PWA manifest and app icon.
+
+## Important limitations
+This is an early design tool, not a professional CAD or engineering application. The scale is provisional: 20 canvas pixels = 1 foot. Calibrate it against a known real-world dimension before relying on measurements. The 3D preview is a simple visualization generated from drawn objects; it does not yet perform architectural wall openings, structural calculations, photorealistic rendering, or a true first-person walkthrough. Projects are stored in the current browser/device and are not cloud-synced.
 
 ## Run locally
 ```bash
 npm install
+npm run build
 npm run dev
 ```
 
-## Build
-```bash
-npm run build
-```
-
-The Vite `base` is configured for the existing repository name `-sk-archi-studio`.
-
-## Important limitations
-- This is an early drawing foundation, not a complete CAD application.
-- Dimensions are currently canvas pixels, not real-world architectural units.
-- SVG export is provided; PDF, DXF, 3D, 360-degree orbit and walkthrough are not implemented yet.
-- Projects are saved only in the current browser on the current device.
+GitHub Pages deployment is configured in `.github/workflows/deploy.yml`.
