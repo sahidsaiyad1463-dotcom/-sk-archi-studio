@@ -1,11 +1,11 @@
 {
   "name": "SK ARCHI STUDIO",
   "short_name": "SK ARCHI",
-  "description": "Design. Visualize. Experience.",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#101827",
+  "background_color": "#eef2f7",
   "theme_color": "#101827",
+  "description": "Design. Visualize. Experience.",
   "icons": [
     {
       "src": "./icon.svg",
